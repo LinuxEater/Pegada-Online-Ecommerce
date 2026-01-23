@@ -1,0 +1,16 @@
+{
+  "name": "Pegada Online",
+  "short_name": "Pegada",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#F8F9FA",
+  "theme_color": "#00A36C",
+  "icons": [
+    {
+      "src": "https://i.ibb.co/yBnCXjXf/Black-and-Cream-Beauty-and-Fashion-Logo-1.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

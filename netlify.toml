@@ -1,0 +1,32 @@
+[build]
+  command = "echo 'Building PegadaOnline - Static SPA' && exit 0"
+  publish = "."
+
+[build.environment]
+  NODE_VERSION = "20"
+  
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[[headers]]
+  for = "/*.js"
+  [headers.values]
+    Content-Type = "application/javascript; charset=UTF-8"
+
+[[headers]]
+  for = "/sw.js"
+  [headers.values]
+    Content-Type = "application/javascript; charset=UTF-8"
+    Service-Worker-Allowed = "/"
+
+[[headers]]
+  for = "/*.css"
+  [headers.values]
+    Cache-Control = "public, max-age=7200"
+
+[[headers]]
+  for = "/*.@(jpg|jpeg|gif|png|webp)"
+  [headers.values]
+    Cache-Control = "public, max-age=7200"

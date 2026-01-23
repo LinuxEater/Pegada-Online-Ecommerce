@@ -1,0 +1,183 @@
+═══════════════════════════════════════════════════════════════
+  ✅ SISTEMA DE SKU PROFISSIONAL - FORMATO COMPACTO
+═══════════════════════════════════════════════════════════════
+
+🎯 FORMATO DO SKU:
+MARCA(2) - MODELO(4) - CATEGORIA(4) - COR(4) - TAMANHO(2)
+
+Exemplo: NK-AI90-CASU-PRET-42
+
+═══════════════════════════════════════════════════════════════
+
+📋 EXEMPLOS REAIS DE SKU GERADO:
+
+Marca: Nike       | Modelo: Air Max 90    | Cat: Casual  | Cor: Preto   | Tam: 42
+→ SKU: NK-AI90-CASU-PRET-42
+
+Marca: Adidas     | Modelo: Ultraboost    | Cat: Esporte | Cor: Branco  | Tam: 40
+→ SKU: DD-ULST-ESPO-BRAN-40
+
+Marca: Puma       | Modelo: RS-X          | Cat: Casual  | Cor: Azul    | Tam: 38
+→ SKU: PM-RSXX-CASU-AZUL-38
+
+Marca: Nike       | Modelo: Air Max 90    | Cat: Casual  | Cor: Branco  | Tam: 42
+→ SKU: NK-AI90-CASU-BRAN-42
+
+Marca: New Balance| Modelo: 574           | Cat: Casual  | Cor: Cinza   | Tam: 41
+→ SKU: NB-574X-CASU-CINZ-41
+
+Marca: Vans       | Modelo: Old Skool     | Cat: Casual  | Cor: Preto   | Tam: 39
+→ SKU: VN-OLOL-CASU-PRET-39
+
+Marca: Converse   | Modelo: Chuck Taylor  | Cat: Casual  | Cor: Vermelho| Tam: 37
+→ SKU: CN-CHOR-CASU-VERM-37
+
+═══════════════════════════════════════════════════════════════
+
+🔤 REGRAS DE CODIFICAÇÃO:
+
+1️⃣ MARCA (2 letras):
+   - Extrai consoantes principais
+   - Nike → NK
+   - Adidas → DD
+   - Puma → PM
+   - New Balance → NB
+   - Vans → VN
+   - Converse → CN
+
+2️⃣ MODELO (4 letras):
+   - 2 primeiras + 2 últimas
+   - Air Max 90 → AI90
+   - Ultraboost → ULST
+   - Chuck Taylor → CHOR
+   - RS-X → RSXX (preenche com X se menor que 4)
+
+3️⃣ CATEGORIA (4 letras):
+   - 4 primeiras letras
+   - Casual → CASU
+   - Esporte → ESPO
+   - Sandalias → SAND
+   - Chinelos → CHIN
+   - Social → SOCI
+
+4️⃣ COR (4 letras):
+   - 4 primeiras letras
+   - Preto → PRET
+   - Branco → BRAN
+   - Azul → AZUL
+   - Vermelho → VERM
+   - Cinza → CINZ
+   - Marrom → MARR
+   - Bege → BEGE
+   - Rosa → ROSA
+
+5️⃣ TAMANHO (2 dígitos):
+   - Primeiro tamanho selecionado
+   - 33 → 33
+   - 42 → 42
+
+═══════════════════════════════════════════════════════════════
+
+🎨 MESMA MARCA/MODELO, VARIAÇÕES DIFERENTES:
+
+Nike Air Max 90 + Casual + Preto + 42   → NK-AI90-CASU-PRET-42
+Nike Air Max 90 + Casual + Preto + 40   → NK-AI90-CASU-PRET-40
+Nike Air Max 90 + Casual + Branco + 42  → NK-AI90-CASU-BRAN-42
+Nike Air Max 90 + Esporte + Preto + 42  → NK-AI90-ESPO-PRET-42
+
+✅ Cada combinação única = SKU único!
+
+═══════════════════════════════════════════════════════════════
+
+🔒 VALIDAÇÃO DE DUPLICATAS:
+
+Tentativa 1:
+  Marca: Nike
+  Modelo: Air Max 90
+  Categoria: Casual
+  Cor: Preto (primeira)
+  Tamanho: 42 (primeiro)
+  ✅ SKU: NK-AI90-CASU-PRET-42 (criado)
+
+Tentativa 2 (idêntico):
+  Marca: Nike
+  Modelo: Air Max 90
+  Categoria: Casual
+  Cor: Preto
+  Tamanho: 42
+  ❌ ERRO: "Produto já existe! SKU: NK-AI90-CASU-PRET-42"
+
+Tentativa 3 (tamanho diferente):
+  Marca: Nike
+  Modelo: Air Max 90
+  Categoria: Casual
+  Cor: Preto
+  Tamanho: 40
+  ✅ SKU: NK-AI90-CASU-PRET-40 (novo produto!)
+
+═══════════════════════════════════════════════════════════════
+
+📊 VANTAGENS DO FORMATO COMPACTO:
+
+✅ SKU curto e fácil de memorizar
+✅ Padrão profissional de código
+✅ Impossível ter duplicatas
+✅ Identificação visual rápida
+✅ Cada variação (cor/tamanho) tem seu código
+✅ Compatível com sistemas de estoque
+✅ Busca eficiente por qualquer parte
+
+═══════════════════════════════════════════════════════════════
+
+🧪 TESTE PRÁTICO:
+
+1. Crie um produto:
+   - Marca: Nike
+   - Modelo: Air Max 90
+   - Categoria: Casual
+   - Cor: Preto (primeira checkbox)
+   - Tamanho: 42 (primeira checkbox)
+   → SKU gerado: NK-AI90-CASU-PRET-42
+
+2. Tente criar idêntico:
+   → ERRO: Produto já existe!
+
+3. Crie com tamanho diferente:
+   - Marca: Nike
+   - Modelo: Air Max 90
+   - Categoria: Casual
+   - Cor: Preto
+   - Tamanho: 40
+   → SKU gerado: NK-AI90-CASU-PRET-40 ✅
+
+4. Crie com cor diferente:
+   - Marca: Nike
+   - Modelo: Air Max 90
+   - Categoria: Casual
+   - Cor: Branco (primeira checkbox)
+   - Tamanho: 42
+   → SKU gerado: NK-AI90-CASU-BRAN-42 ✅
+
+═══════════════════════════════════════════════════════════════
+
+💡 DICA IMPORTANTE:
+
+O SKU usa apenas a PRIMEIRA COR e o PRIMEIRO TAMANHO selecionados!
+
+Se você marcar:
+  ☑ Preto (primeira)
+  ☑ Branco
+  ☑ Azul
+
+E tamanhos:
+  ☑ 40 (primeiro)
+  ☑ 42
+
+O SKU será: NK-AI90-CASU-PRET-40
+
+Para criar outras variações, marque a cor/tamanho desejado como primeiro!
+
+═══════════════════════════════════════════════════════════════
+
+🎉 SKU PROFISSIONAL E ÚNICO GARANTIDO!
+

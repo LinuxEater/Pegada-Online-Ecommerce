@@ -1,0 +1,27 @@
+{
+  "name": "pegada-online",
+  "version": "1.0.0",
+  "description": "SPA e-commerce com Firebase - Gestão de loja com chat integrado",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx http-server . -p 8080",
+    "build": "echo 'Static site - no build required'",
+    "test": "echo 'Tests available in tests/ folder'"
+  },
+  "keywords": [
+    "ecommerce",
+    "firebase",
+    "spa",
+    "chat",
+    "realtime"
+  ],
+  "author": "Crawford",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/seu-usuario/pegada-online"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
